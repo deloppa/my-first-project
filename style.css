@@ -1,0 +1,79 @@
+body {
+    background-color: rgb(94, 62, 118);
+}
+
+h1 {
+    background-color: rgb(219, 197, 247);
+    text-align: center;
+    color: darkslateblue;
+}
+
+img {
+    width: 800px;
+    margin: 50px;
+    border: 10px double violet;
+}
+
+.image4 {
+    border-bottom: 10px dashed magenta;
+}
+
+.image2 {
+    border-top-left-radius: 300px;
+    border-bottom-right-radius: 300px;
+}
+
+a {
+    color: chartreuse;
+    text-decoration: none;
+}
+
+ul {
+    color: lavender;
+    list-style: "🛴 ";
+}
+
+.b1 {
+    color: rgb(226, 142, 187);
+    background-color: rgb(255, 58, 222);
+    padding: 30px;
+    margin: 150px;
+    border-radius: 50%;
+    display: inline-block;
+    transition: all 1s;
+}
+
+.b1:hover {
+    background-color: rgb(110, 10, 104);
+    color: rgb(255, 56, 89);
+    transform: scale(1.5);
+}
+
+.b2 {
+    background: linear-gradient(to right, orange, hotpink);
+    color: black;
+    padding: 10px 40px;
+    border-radius: 10px;
+    display: inline-block;
+    transition: all 3s;
+}
+
+.b2:hover {
+    color: white;
+    background: linear-gradient(to right, darkslateblue, purple);
+    transform: rotate(720deg);
+}
+
+.b3 {
+    color: chartreuse;
+    display: inline-block;
+    margin: 150px;
+    border: 2px solid chartreuse;
+    padding: 10px 30px;
+    transition: all 1s;
+}
+
+.b3:hover {
+    box-shadow: 0px 10px 10px chartreuse;
+    transform: translateY(-10px);
+}
